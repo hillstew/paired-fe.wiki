@@ -22,5 +22,5 @@ Thanks again for pairing with one another and making everyone's Turing experienc
 
 The Paired Dev Team
 
-2.0 ("Landslide") Team: [Carleigh Crockett](https://github.com/Capleugh), [Daniel Frampton](https://github.com/DanielEFrampton), [Matt Simon](https://github.com/msimon42), and [Rebecca Robran](https://github.com/rer7891)
+2.0 ("Landslide") Team: [Carleigh Crockett](https://github.com/Capleugh), [Daniel Frampton](https://github.com/DanielEFrampton), [Matt Simon](https://github.com/msimon42), and [Rebecca Robran](https://github.com/rer7891) 
 Original Dev Team: [Hillary Stewart](https://github.com/hillstew), [Tiffany Bachmann](https://github.com/trbachmann), [Jeo D](https://github.com/dForDeveloper), and [Aaron Roberts](https://github.com/jaaronbr)
