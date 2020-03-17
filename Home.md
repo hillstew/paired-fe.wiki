@@ -1,1 +1,3 @@
-Welcome to the Paired Wiki!
+Welcome to the Paired Wiki 
+
+More info coming soon!
